@@ -106,6 +106,8 @@ def run():
                      {"key": "zuii", "label": "随意契約の割合", "label_en": "Negotiated share", "type": "num", "fmt": "pct"}]},
     ]
     meta = {"data_period": "%d〜%d年度" % (int(df["fy"].min()), fy_max),
+            "headline": "国の同じ仕事を、ほかの会社が一度も取れずに同じ会社が3年度以上続けて落札している案件が%s件あります。最長は%d年度連続。" % (format(len(streak), ","), streak[0]["years"]),
+            "headline_en": "%s government jobs were won by the same company for 3+ straight years with no other winner." % format(len(streak), ","),
             "stats": [{"label": "調べた落札", "label_en": "Awards", "value": len(df), "unit": "件"},
                       {"label": "3年以上同じ会社だけが落札", "label_en": "3+ year streaks", "value": len(streak), "unit": "件"},
                       {"label": "落札額の合計（直近5年度）", "label_en": "Total, last 5 FY", "value": float(r5["price"].sum()) / 1e12, "fmt": "1", "unit": "兆円"}],
