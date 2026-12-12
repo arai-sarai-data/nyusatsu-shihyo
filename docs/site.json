@@ -1,0 +1,31 @@
+{
+ "repo": "arai-sarai-data/nyusatsu-shihyo",
+ "title": "入札のふしぎ指標",
+ "title_en": "Procurement Pattern Indicators",
+ "short": "入札のふしぎ指標",
+ "short_en": "Procurement Pattern Indicators",
+ "tagline": "毎年同じ会社が同じ仕事を取る。年度末に契約が集まる。1社に偏る。国の落札実績から、気になるパターンを数字にしました。",
+ "tagline_en": "The same firm wins the same job every year; contracts pile up at fiscal year-end; spending concentrates on one firm. Patterns in national procurement data.",
+ "color": "#f08c00",
+ "hashtags": [
+  "入札",
+  "政府調達"
+ ],
+ "langs": [
+  "ja",
+  "en"
+ ],
+ "search": {
+  "placeholder": "会社名・案件名・府省で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "調達ポータルの落札実績オープンデータ（国の府省等の落札案件）から、落札の偏りや繰り返しのパターンを数値で示します。",
+  "method": "連続落札＝府省と案件名（年度表記などを除いたもの）が同じ案件を、同じ会社が何年度続けて落札したか。1社集中度＝府省ごとの落札額のうち最大の1社が占める割合。年度末集中度＝3月に落札決定した額の割合。",
+  "notes": [
+   "これらは統計的な指標であり、談合や不正を示すものではありません。専門性の高い業務では同じ会社が続けて落札するのが自然な場合もあります。",
+   "予定価格や入札参加者数はオープンデータに含まれないため、落札率などは計算していません。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me"
+}
