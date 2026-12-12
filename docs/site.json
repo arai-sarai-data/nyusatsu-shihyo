@@ -13,7 +13,10 @@
  ],
  "langs": [
   "ja",
-  "en"
+  "en",
+  "zh",
+  "ko",
+  "es"
  ],
  "search": {
   "placeholder": "会社名・案件名・府省で検索",
@@ -27,5 +30,14 @@
    "予定価格や入札参加者数はオープンデータに含まれないため、落札率などは計算していません。"
   ]
  },
- "contact": "arai-sarai-data@proton.me"
+ "contact": "arai-sarai-data@proton.me",
+ "title_zh": "招标异常指标",
+ "tagline_zh": "同一家公司年年拿下同一项工作，合同集中在年末，金额偏向一家公司——用数字呈现国家招标中的可疑模式。",
+ "short_zh": "招标异常指标",
+ "title_ko": "입찰 이상 지표",
+ "tagline_ko": "매년 같은 회사가 같은 일을 따낸다. 연말에 계약이 몰린다. 국가 낙찰 실적의 이상한 패턴을 숫자로.",
+ "short_ko": "입찰 이상 지표",
+ "title_es": "Indicadores de licitación",
+ "tagline_es": "La misma empresa gana el mismo trabajo cada año, los contratos se acumulan al cierre del año fiscal: patrones en la contratación pública de Japón.",
+ "short_es": "Indicadores de licitación"
 }
